@@ -6,11 +6,17 @@
 
 A tiny Python program that writes one loading-screen tip for surviving adult life to `/output/entry.txt`.
 
+The tip, in loading-screen voice: date your leftovers, or future you
+opens the fridge like a detective with no case file.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+It validates the gate first: one line, at most 160 characters,
+at most 25 words, plain English ASCII, no padding spaces.
 
 ---
 
